@@ -1,67 +1,67 @@
 # PHX EmberTrace 0.8 Beta
 
-*[English version](README.en.md)*
+*[German documentation](docs/de/README.md)*
 
-PHX EmberTrace ist ein Windows-Programm zum Suchen von Dateien und zum Sortieren
-von Bildern, Videos und Audiodateien.
+PHX EmberTrace is a Windows application for finding files and for sorting
+pictures, videos and audio files.
 
-> **Beta:** Unerwartete Fehler sind möglich. Probiere Verschieben, Sortieren und
-> Löschen zuerst mit Kopien aus und behalte ein unabhängiges Backup.
+> **Beta:** Unexpected errors are possible. Try moving, sorting and deleting with
+> copies first and keep an independent backup.
 >
-> **Nicht digital signiert:** Windows und der Browser können vor dem Setup warnen.
-> Siehe [Installation](INSTALLATION.de.md).
+> **Not digitally signed:** Windows and your browser may warn about the installer.
+> See [Installation](INSTALLATION.en.md).
 
-[**Windows-Installer herunterladen**](https://github.com/MCJocky/PHX-EmberTrace-Releases/releases/download/v0.8.0-beta.1/PHX-EmberTrace-Setup.exe) · [Release v0.8.0-beta.1](https://github.com/MCJocky/PHX-EmberTrace-Releases/releases/tag/v0.8.0-beta.1)
+[**Download for Windows**](https://github.com/MCJocky/PHX-EmberTrace-Releases/releases/download/v0.8.0-beta.1/PHX-EmberTrace-Setup.exe) · [Release v0.8.0-beta.1](https://github.com/MCJocky/PHX-EmberTrace-Releases/releases/tag/v0.8.0-beta.1)
 
-![Hauptfenster im Phoenix-Design](screenshots/de/01-hauptfenster-phoenix.png)
+![Main window, Phoenix theme](screenshots/en/01-main-window-phoenix.png)
 
-## Funktionen
+## Features
 
-- Dateien nach Name, Jahr und Dateityp suchen
-- Treffer anzeigen, kopieren oder verschieben
-- Medien nach Jahr oder in Monatsordner wie `01 Januar` sortieren
-- Kopien prüfen, bevor Originale zum Löschen angeboten werden
-- Bei vorhandenen Dateinamen fragen: ersetzen, überspringen, beide behalten oder abbrechen
-- Verschiebeprotokoll mit Herkunft, Ziel und Ergebnis
-- Beim Start nach neuen Versionen auf GitHub suchen; installiert wird nur nach deiner Zustimmung
-- Designs Dunkel, Hell und Phoenix
-- Deutsch, Englisch, Niederländisch, Französisch, Spanisch und Polnisch
+- Search files by name, year and file type
+- Show, copy or move the matches
+- Sort media by year or into month folders
+- Verify copies before originals are offered for deletion
+- When a file name already exists, ask: replace, skip, keep both or cancel
+- Move log with source, target and result
+- Look for new versions on GitHub at start; installs only after you agree
+- Dark, Light and Phoenix themes
+- German, English, Dutch, French, Spanish and Polish
 
-| Dateisuche | Sortierung abgeschlossen |
+| File search | Sorting completed |
 | --- | --- |
-| ![Dateisuche](screenshots/de/02-dateisuche.png) | ![Abgeschlossene Sortierung](screenshots/de/04-sortierung-abgeschlossen.png) |
+| ![File search](screenshots/en/02-file-search.png) | ![Completed sorting run](screenshots/en/04-sorting-completed.png) |
 
-Weitere Bilder liegen in [screenshots/de](screenshots/de/). Alle gezeigten Dateien sind künstliche Testdaten.
+More pictures are in [screenshots/en](screenshots/en/). All files shown are artificial test data.
 
-## Sicherheit beim Sortieren
+## Safety when sorting
 
-EmberTrace kopiert Medien zuerst in den Zielordner und kontrolliert die Kopien.
-Originale werden beim Sortieren nur nach deiner Bestätigung gelöscht, und nur wenn
-Original und Kopie unmittelbar davor per SHA-256 übereinstimmen. **Das Löschen ist
-endgültig** (kein Papierkorb).
+EmberTrace first copies media to the target folder and checks the copies.
+When sorting, originals are deleted only after your confirmation, and only if the
+original and the copy match by SHA-256 immediately before. **Deletion is
+permanent** (not the Recycle Bin).
 
-Wählst du „Ersetzen“, wandert die alte Datei in den Unterordner `_ersetzt` (in
-anderen Sprachen `_replaced`, `_vervangen`, `_remplace`, `_reemplazado`,
-`_zastapione`). Suche und Sortierer überspringen diese Ordner.
+If you choose “Replace”, the old file is moved to a `_replaced` subfolder
+(`_ersetzt`, `_vervangen`, `_remplace`, `_reemplazado`, `_zastapione` in other
+languages). Search and sorter skip these folders.
 
-Aus Laufwerksstämmen sowie Windows- und Programmordnern wird nicht verschoben
-oder sortiert. Suchen und Kopieren von einem Laufwerksstamm bleiben möglich.
+Moving and sorting from drive roots and from Windows or program folders is
+blocked. Searching and copying from a drive root remain possible.
 
-## Dokumente
+## Documents
 
-- [Systemanforderungen](SYSTEMANFORDERUNGEN.de.md)
-- [Installation und Deinstallation](INSTALLATION.de.md)
-- [Bekannte Einschränkungen](BEKANNTE_EINSCHRAENKUNGEN.de.md)
-- [Release Notes](RELEASE_NOTES.de.md) · [Änderungsverlauf](CHANGELOG.de.md)
-- [Datenschutz](DATENSCHUTZ.de.md)
-- [Lizenz](LICENSE.txt) (Englisch) · [Fremdkomponenten](THIRD-PARTY-NOTICES.txt)
-- [SHA-256-Prüfsumme](SHA256SUMS.txt)
+- [System requirements](SYSTEM_REQUIREMENTS.en.md)
+- [Installation and uninstallation](INSTALLATION.en.md)
+- [Known limitations](KNOWN_LIMITATIONS.en.md)
+- [Release notes](RELEASE_NOTES.en.md) · [Changelog](CHANGELOG.en.md)
+- [Privacy](PRIVACY.en.md)
+- [License](LICENSE.txt) · [Third-party notices](THIRD-PARTY-NOTICES.txt)
+- [SHA-256 checksum](SHA256SUMS.txt)
 
-## Fehler melden
+## Reporting problems
 
-Schreibe an `phx.service@outlook.com` mit EmberTrace- und Windows-Version, deinen
-Schritten, dem erwarteten und dem tatsächlichen Verhalten, wenn möglich mit
-Bildschirmfoto und Protokollen (Menü mit den drei Punkten → Protokollordner öffnen).
-**Protokolle enthalten Datei- und Ordnerpfade.** Prüfe sie vor dem Senden.
+Write to `phx.service@outlook.com` with your EmberTrace and Windows version, the
+steps you took, what you expected and what happened, if possible with a screenshot
+and the logs (three-dot menu → open the log folder).
+**Logs contain file and folder paths.** Check them before sending.
 
-Copyright © 2026 MCJocky. Alle Rechte vorbehalten.
+Copyright © 2026 MCJocky. All rights reserved.

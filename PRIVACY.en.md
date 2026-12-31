@@ -1,7 +1,7 @@
 # Privacy in PHX EmberTrace
 
 As of 30 December 2026. Translation of the German text in
-[DATENSCHUTZ.de.md](DATENSCHUTZ.de.md).
+[German privacy notice](docs/de/DATENSCHUTZ.de.md).
 
 PHX EmberTrace processes the selected files locally on your computer. Files and
 file contents are not transferred to a server of the developer. The application
